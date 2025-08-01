@@ -7,9 +7,7 @@ export const Route = createFileRoute('/')({
 
 const App = () => {
   return (
-    <div>
-      <Button>Click me</Button>
-    </div>
+    <Button>Click me</Button>
   );
 }
 
