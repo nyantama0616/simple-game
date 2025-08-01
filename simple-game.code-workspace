@@ -1,0 +1,17 @@
+{
+    "folders": [
+        {
+            "name": "simple-game",
+            "path": "."
+        },
+        {
+            "name": "frontend",
+            "path": "frontend"
+        }
+    ],
+    "settings": {
+        "files.exclude": {
+            "frontend": true
+        }
+    }
+}
