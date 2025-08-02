@@ -13,6 +13,10 @@ export default defineConfig({
     tailwindcss(),
     tsconfigPaths(),
   ],
+  server: {
+    port: 29050,
+    host: true,
+  },
   resolve: {
     alias: {
       '@': new URL('./src', import.meta.url).pathname,

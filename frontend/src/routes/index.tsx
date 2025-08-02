@@ -1,12 +1,17 @@
 import { createFileRoute } from '@tanstack/react-router';
-import { Button } from '@chakra-ui/react';
+
+const x = 1;
 
 export const Route = createFileRoute('/')({
   component: () => <App />,
 });
 
 const App = () => {
-  return <Button>Click me</Button>;
+  return <Hoge />;
 };
+
+function Hoge() {
+  return <div>Hoge</div>;
+}
 
 export default App;
