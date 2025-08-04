@@ -9,11 +9,11 @@ import type { IconButtonProps, SpanProps } from '@chakra-ui/react';
 
 export interface ColorModeProviderProps extends ThemeProviderProps {}
 
-export function ColorModeProvider(props: ColorModeProviderProps) {
+export const ColorModeProvider = (props: ColorModeProviderProps) => {
   return (
     <ThemeProvider attribute="class" disableTransitionOnChange {...props} />
   );
-}
+};
 
 export type ColorMode = 'light' | 'dark';
 
@@ -41,10 +41,10 @@ export function useColorModeValue<T>(light: T, dark: T) {
   return colorMode === 'dark' ? dark : light;
 }
 
-export function ColorModeIcon() {
+export const ColorModeIcon = () => {
   const { colorMode } = useColorMode();
   return colorMode === 'dark' ? <LuMoon /> : <LuSun />;
-}
+};
 
 interface ColorModeButtonProps extends Omit<IconButtonProps, 'aria-label'> {}
 
