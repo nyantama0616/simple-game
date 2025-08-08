@@ -3,4 +3,9 @@ version: '3.8'
 services:
   app:
     build: .
-    container_name: hello-world-app
+    container_name: chat-websocket-server
+    ports:
+      - "8765:8765"
+    volumes:
+      - .:/app
+    command: python3 main.py
